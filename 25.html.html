@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cellular Flame Instability & Burning Velocity Acceleration</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#0B3C5D;
+  --secondary:#145DA0;
+  --accent:#FF6B35;
+  --highlight:#2CA58D;
+  --light:#F4F7FA;
+  --dark:#1B1F23;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Inter',sans-serif;background:var(--light);color:var(--dark);line-height:1.7;}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;}
+section{padding:5rem 1.5rem;max-width:1100px;margin:auto;}
+.hero{background:linear-gradient(135deg,var(--primary),var(--secondary));color:white;text-align:center;padding:6rem 1.5rem;}
+.hero h1{font-size:2.7rem;margin-bottom:1rem;}
+.hero p{max-width:750px;margin:auto;font-size:1.15rem;opacity:0.95;}
+.badge{display:inline-block;background:var(--accent);padding:0.4rem 0.9rem;border-radius:50px;font-size:0.8rem;margin-bottom:1.5rem;font-weight:600;}
+
+/* Graphical Abstract */
+.graphic{background:white;border-radius:20px;padding:3rem;box-shadow:0 15px 40px rgba(0,0,0,0.08);}
+.flow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:2rem;gap:2rem;}
+.node{flex:1 1 250px;background:linear-gradient(135deg,var(--secondary),var(--highlight));color:white;padding:2rem;border-radius:18px;text-align:center;transition:0.3s;}
+.node:hover{transform:translateY(-10px);box-shadow:0 15px 25px rgba(0,0,0,0.15);} 
+.arrow{font-size:2rem;color:var(--accent);} 
+
+/* Grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:2rem;}
+.card{background:white;padding:2rem;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,0.06);transition:0.3s;}
+.card:hover{transform:translateY(-8px);} 
+.card h3{margin-bottom:0.8rem;color:var(--primary);} 
+
+/* Accordion */
+.accordion{margin-top:2rem;}
+.accordion-item{background:white;margin-bottom:1rem;border-radius:14px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,0.05);} 
+.accordion-header{padding:1rem 1.5rem;font-weight:600;cursor:pointer;background:var(--primary);color:white;}
+.accordion-content{max-height:0;overflow:hidden;transition:max-height 0.4s ease;padding:0 1.5rem;background:#fff;}
+.accordion-content p{padding:1rem 0;}
+
+footer{background:var(--primary);color:white;text-align:center;padding:2.5rem 1rem;font-size:0.9rem;}
+
+@media(max-width:768px){
+.hero h1{font-size:2rem;}
+.flow{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="badge">Peer-Reviewed Research</div>
+<h1>Cellular Flame Instability Drives Burning Velocity Acceleration</h1>
+<p>An experimental study exploring how flame front cellularity modifies the burning velocity of ethanol/air mixtures under constant-volume combustion.</p>
+</section>
+
+<section>
+<div class="graphic">
+<h2>Graphical Abstract</h2>
+<p><strong>Core Thesis:</strong> The formation of cellular structures along the flame front increases reactive surface area and triggers measurable acceleration in burning velocity.</p>
+<div class="flow">
+<div class="node">Controlled Ethanol/Air Mixture<br>Defined Initial Pressure & Temperature</div>
+<div class="arrow">➜</div>
+<div class="node">Hydrodynamic & Diffusive Instabilities<br>Cellular Flame Front Formation</div>
+<div class="arrow">➜</div>
+<div class="node">Expanded Reaction Surface<br>Burning Velocity Acceleration</div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>The Scientific Problem</h2>
+<p>Small-scale instabilities in laminar flames can drastically change combustion dynamics. Understanding how cellularity emerges and evolves is critical for predicting flame acceleration and preventing unsafe combustion transitions.</p>
+</section>
+
+<section>
+<h2>Experimental Evidence & Key Arguments</h2>
+<div class="grid">
+<div class="card">
+<h3>Experimental Parameters</h3>
+<p>Equivalence ratio: 0.8–1.4<br>Initial pressure: 0.15–0.30 MPa<br>Initial temperature: 343–373 K</p>
+</div>
+<div class="card">
+<h3>Methodology</h3>
+<p>High-speed Schlieren visualization in a constant-volume combustion bomb enabled direct observation of flame front evolution.</p>
+</div>
+<div class="card">
+<h3>Observed Acceleration Modes</h3>
+<p>Three distinct behaviors were identified: single-step acceleration, two-stage acceleration, and progressive acceleration.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Interactive Insights</h2>
+<div class="accordion">
+<div class="accordion-item">
+<div class="accordion-header">What triggers cellular instability?</div>
+<div class="accordion-content"><p>Higher pressures and richer mixtures intensify hydrodynamic instabilities that distort the flame front into cellular patterns.</p></div>
+</div>
+<div class="accordion-item">
+<div class="accordion-header">Why does burning velocity increase?</div>
+<div class="accordion-content"><p>Cellular structures increase the effective flame surface area, enhancing the global reaction rate and accelerating propagation.</p></div>
+</div>
+<div class="accordion-item">
+<div class="accordion-header">Engineering Implications</div>
+<div class="accordion-content"><p>The findings improve predictive combustion modeling and support safer, more efficient engine and energy system design.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Implications for Combustion Science</h2>
+<p>This research advances understanding of laminar-to-accelerated flame transitions, contributing to improved combustion efficiency, safety, and modeling accuracy in industrial and propulsion systems.</p>
+</section>
+
+<footer>
+<p><strong>APA Citation:</strong><br>
+Reyes Serrano, M., Sastre Zamora, R., Do, H.-Q., & Moyne, L. L. (2026). Impact of cellularity in the flame front on the burning velocity acceleration of ethanol/air flames in constant volume combustion bomb. <em>Measurement, 259</em>, 119667. https://doi.org/10.1016/j.measurement.2025.119667</p>
+</footer>
+
+<script>
+document.querySelectorAll('.accordion-header').forEach(header=>{
+ header.addEventListener('click',()=>{
+   const content=header.nextElementSibling;
+   content.style.maxHeight=content.style.maxHeight?null:content.scrollHeight+'px';
+ });
+});
+</script>
+
+</body>
+</html>
